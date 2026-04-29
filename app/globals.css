@@ -10,6 +10,15 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Investa Theme Colors */
+  --color-investa-bg: #090a10;
+  --color-investa-primary: #6366f1; /* indigo-500 */
+  --color-investa-primary-dark: #4f46e5; /* indigo-600 */
+  --color-investa-secondary: #8b5cf6; /* violet-500 */
+  --color-investa-accent: #10b981; /* emerald-500 */
+  --color-investa-text-light: #f1f5f9; /* slate-100 */
+  --color-investa-text-muted: #94a3b8; /* slate-400 */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -24,3 +33,5 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
